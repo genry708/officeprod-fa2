@@ -1,0 +1,38 @@
+body{
+    background-image: url('cinnamo.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+h1{
+    text-align: center;
+    background-color: #f5f5dc;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 2px dotted blue;
+    padding: 10px 15px ;
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+p{
+    text-align: justify;
+    font-style: italic;
+    background-color: hsl(60, 100%, 97%);
+    padding: 20px;
+    border-bottom: 3px ridge black;
+    border-top: 3px solid black;
+    border-left: 3px dashed black;
+    border-right: 3px dotted black;
+    width: 500px;
+}
+
+span{
+    font-weight: bold;
+    font-style: italic;
+    color: rgb(18, 89, 188);
+    margin-left: 2px;
+    margin-right: 5px;
+}
